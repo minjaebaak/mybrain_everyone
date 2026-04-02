@@ -1,0 +1,9 @@
+[project]
+name = "mybrain"
+version = "1.0.0"
+description = "NeuronFS-based personal cognitive engine for minjaebaak"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+brain = "engine.cli:main"

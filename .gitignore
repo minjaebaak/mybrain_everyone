@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+brain_state.json
+.cursorrules
+.pytest_cache/
+GENESIS.md
+.claude/
+.mcp.json
